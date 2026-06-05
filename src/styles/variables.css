@@ -1,0 +1,22 @@
+:root {
+  /* Backgrounds */
+  --bg-primary: #050505;
+  --bg-secondary: #0b0b0b;
+  --bg-card: #121212;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  --text-muted: #6f6f6f;
+
+  /* Boom Colors */
+  --boom-orange: #ff5a1f;
+  --boom-glow: #ff7a00;
+  --boom-yellow: #ffc700;
+
+  /* Borders */
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+}
