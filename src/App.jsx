@@ -9,7 +9,7 @@ import FlavorImpact from "../src/sections/FlavorImpact/FlavorImpact";
 import IngredientLab from "../src/sections/IngredientLab/IngredientLab";
 import Reassembly from "../src/sections/Reassembly/Reassembly";
 import Reviews from "../src/sections/Reviews/Reviews";
-import Xray from "../src/sections/Xray/Xray";
+import WhyBoom from "../src/sections/WhyBoomburger/WhyBoomburger";
 
 function App() {
   return (
@@ -20,7 +20,7 @@ function App() {
       <Explosion />
       <IngredientLab />
       <Reassembly />
-      <Xray />
+      <WhyBoom />
       <FlavorImpact />
       <Reviews />
       <FinalReveal />
